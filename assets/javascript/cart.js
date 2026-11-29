@@ -1,19 +1,15 @@
 // MSSV: B2305989 
 // HỌ VÀ TÊN: LÊ XUÂN ANH
-
-
 var CART_KEY = "gioHangPCStore";
 var totals = document.querySelectorAll(".price-total2");
 var price_totals = document.querySelector('input[name="total_price"]');
 var finalPrice = 0;
 var discount = 0;
 var applied = false;
-
 // LAY DU LIEU GIO HANG
 function getCart() {
     return JSON.parse(localStorage.getItem(CART_KEY)) || [];
 }
-
 // LUU DU LIEU GIO HANG
 function saveCart() {
     var cart = [];
