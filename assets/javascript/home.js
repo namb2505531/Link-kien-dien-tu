@@ -106,58 +106,16 @@ const timer = setInterval(updateCountdown, 1000); // Lập lại hàm sau 1s
 
 // nút lọc các sản phẩm nổi bật
 const pdHot = [
-  {
-    id: "003",
-    url: "/assets/img/home-page/NVIDIA-RTX-4090-24GB-GDDR6X.png",
-    hdg: "NVIDIA RTX 4090",
-    hdgGra: "24GB GDDR6X",
-    subHdg:
-      "Xử lý đồ họa đỉnh cao, Ray Tracing thế hệ mới & Công nghệ DLSS 3.5 AI Super Resolution.",
-  },
-  {
-    id: "004",
-    url: "/assets/img/home-page/NVIDIA-RTX-4090-24GB-GDDR6X.png",
-    hdg: "NVIDIA RTX 4090",
-    hdgGra: "24GB GDDR6X",
-    subHdg:
-      "Xử lý đồ họa đỉnh cao, Ray Tracing thế hệ mới & Công nghệ DLSS 3.5 AI Super Resolution.",
-  },
+  "003",
+  "004"
 ];
 const pdNew = [
-  {
-    id: "001",
-    url: "/assets/img/home-page/NVIDIA-RTX-4090-24GB-GDDR6X.png",
-    hdg: "NVIDIA RTX 4090",
-    hdgGra: "24GB GDDR6X",
-    subHdg:
-      "Xử lý đồ họa đỉnh cao, Ray Tracing thế hệ mới & Công nghệ DLSS 3.5 AI Super Resolution.",
-  },
-  {
-    id: "004",
-    url: "/assets/img/home-page/NVIDIA-RTX-4090-24GB-GDDR6X.png",
-    hdg: "NVIDIA RTX 4090",
-    hdgGra: "24GB GDDR6X",
-    subHdg:
-      "Xử lý đồ họa đỉnh cao, Ray Tracing thế hệ mới & Công nghệ DLSS 3.5 AI Super Resolution.",
-  },
-  {
-    id: "005",
-    url: "/assets/img/home-page/NVIDIA-RTX-4090-24GB-GDDR6X.png",
-    hdg: "NVIDIA RTX 4090",
-    hdgGra: "24GB GDDR6X",
-    subHdg:
-      "Xử lý đồ họa đỉnh cao, Ray Tracing thế hệ mới & Công nghệ DLSS 3.5 AI Super Resolution.",
-  },
+  "001",
+  "004",
+  "005"
 ];
 const pdHRcm = [
-  {
-    id: "003",
-    url: "/assets/img/home-page/NVIDIA-RTX-4090-24GB-GDDR6X.png",
-    hdg: "NVIDIA RTX 4090",
-    hdgGra: "24GB GDDR6X",
-    subHdg:
-      "Xử lý đồ họa đỉnh cao, Ray Tracing thế hệ mới & Công nghệ DLSS 3.5 AI Super Resolution.",
-  },
+  "003",
 ];
 const elmPd = document.getElementById("products");
 const pdStList = document.getElementsByClassName("products__section-item");
@@ -183,7 +141,7 @@ function locPd(List) {
   for (const e1 of pdListhot) {
     let check = false;
     for (let i = 0; i < List.length; i++) {
-      if (e1.id === List[i].id) {
+      if (e1.id === List[i]) {
         check = true;
         break;
       }
